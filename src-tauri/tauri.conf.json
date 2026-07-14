@@ -1,0 +1,46 @@
+{
+  "identifier": "com.example.WheelOfFortune",
+  "productName": "WheelOfFortune",
+  "version": "1.0.0",
+  "description": "A Wheel of Fortune app",
+  "authors": ["User"],
+  "license": "MIT",
+  "allowlist": {
+    "all": false,
+    "clipboard": {
+      "all": false,
+      "writeText": true
+    }
+  },
+  "bundle": {
+    "active": true,
+    "targets": "all",
+    "icon": [
+      {
+        "file": "../icons/icon.png",
+        "sizes": [16, 32, 64, 128, 256, 512, 1024]
+      }
+    ],
+    "macOS": {
+      "entitlements": null,
+      "hardenedRuntime": true,
+      "gatekeeper": null,
+      "notarization": null
+    }
+  },
+  "updater": {
+    "active": false
+  },
+  "windows": [
+    {
+      "title": "Wheel of Fortune",
+      "width": 800,
+      "height": 700,
+      "minWidth": 600,
+      "minHeight": 500,
+      "resizable": true,
+      "decorations": true,
+      "visible": true
+    }
+  ]
+}
