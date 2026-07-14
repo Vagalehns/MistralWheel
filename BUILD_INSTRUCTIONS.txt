@@ -1,0 +1,81 @@
+================================================================================
+WHEEL OF FORTUNE APP - BUILD INSTRUCTIONS
+================================================================================
+
+I've created a complete Wheel of Fortune app for macOS using Tauri + Vue.js.
+
+TO BUILD AND RUN:
+=================
+
+1. On your macOS machine, navigate to the WheelOfFortune folder:
+   cd /path/to/WheelOfFortune
+
+2. Install dependencies:
+   npm install
+
+3. Generate the app icon (optional but recommended):
+   brew install imagemagick  # If you don't have ImageMagick
+   ./generate_icon.sh
+
+4. Run in development mode:
+   npm run tauri:dev
+
+5. Build the standalone app:
+   npm run tauri:build
+
+The built app will be at:
+   WheelOfFortune/src-tauri/target/release/bundle/macos/WheelOfFortune.app
+
+FEATURES:
+=========
+✓ Add multiple items (one per line)
+✓ Automatic filtering: empty lines, emojis, lines starting with _
+✓ Beautiful animated wheel with 12 different colors
+✓ Smooth 4-second spin animation
+✓ Random selection when wheel stops
+✓ Copy selected item to clipboard
+✓ Remove selected item or any item from the list
+✓ Spin again without clearing
+✓ View all items on the wheel
+✓ Clear all items
+✓ Persistent storage (items saved between sessions)
+✓ Responsive design
+✓ Toast notifications for actions
+✓ Modern macOS-style UI
+
+FILES CREATED:
+==============
+WheelOfFortune/
+├── src/
+│   ├── App.vue          - Main app with all functionality
+│   ├── main.js          - Vue entry point
+│   └── styles.css       - Global styles
+├── icons/
+│   ├── icon.svg         - App icon (SVG source)
+│   └── icon.png         - App icon (placeholder)
+├── src-tauri/
+│   ├── Cargo.toml       - Rust configuration
+│   ├── tauri.json       - Tauri configuration
+│   └── src/main.rs      - Rust backend
+├── package.json         - Node.js dependencies
+├── vite.config.js       - Vite configuration
+├── index.html           - HTML entry point
+├── README.md            - Full documentation
+├── generate_icon.sh     - Script to generate icon
+└── .gitignore           - Git ignore file
+
+REQUIREMENTS:
+=============
+- Node.js v18+
+- Rust (install via rustup)
+- macOS
+- Xcode Command Line Tools
+
+NOTES:
+======
+- The placeholder icon.png is minimal. For best results, generate a proper
+  icon from icon.svg using ImageMagick or an image editor.
+- The app uses localStorage to save items between sessions.
+- All filtering happens automatically when you click "Add to Wheel".
+
+================================================================================
