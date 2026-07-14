@@ -19,13 +19,6 @@
         "decorations": true,
         "visible": true
       }
-    ],
-    "plugins": {
-      "clipboard-manager": {
-        "permissions": {
-          "writeText": true
-        }
-      }
-    }
+    ]
   }
 }
