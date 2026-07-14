@@ -5,10 +5,7 @@
   "bundle": {
     "active": true,
     "targets": "all",
-    "icon": "../icons/icon.png",
-    "macOS": {
-      "hardenedRuntime": true
-    }
+    "icon": ["../icons/icon.png"]
   },
   "app": {
     "windows": [
@@ -22,11 +19,13 @@
         "decorations": true,
         "visible": true
       }
-    ]
-  },
-  "permissions": {
-    "clipboard": {
-      "writeText": true
+    ],
+    "plugins": {
+      "clipboard-manager": {
+        "permissions": {
+          "writeText": true
+        }
+      }
     }
   }
 }
